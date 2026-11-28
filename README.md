@@ -252,16 +252,6 @@ You can also use a coding agent with the bundled RUA CLI: read
 example is documented in `examples/python/README.md`. Both can use the same
 station and matching checkout.
 
-If you have Rust installed, you can also install the CLI from crates.io starting
-with RUA 0.1.11. Match the installed CLI to the station version:
-
-```sh
-cargo install hebbian-rua --version "=$rua_version" --locked
-hebbian-rua --help
-```
-
-The station still runs from the published wheel.
-
 [skill]: https://github.com/Hebbian-Robotics/rua-hackathon-skill/blob/main/rua-hackathon-setup/SKILL.md
 [codex-skills]: https://developers.openai.com/codex/skills/
 [claude-skills]: https://code.claude.com/docs/en/skills

@@ -224,11 +224,6 @@ published wheel. Start with its help:
 uvx --from "hebbian-rua==$rua_version" hebbian-rua --help
 ```
 
-If the participant prefers Cargo and has Rust installed, releases starting with
-0.1.11 also provide the CLI through crates.io. Install the exact station version
-and verify it with `cargo install hebbian-rua --version "=$rua_version" --locked`
-and `hebbian-rua --help`. The station itself still uses the published wheel.
-
 Read `cli/skills/rua-cli/SKILL.md` from the checkout for CLI operations. Use
 the installed CLI’s per-command `--help` for flags, units, and JSON shapes.
 Start with “Describe what you can observe. Keep the arm and gripper still.”
