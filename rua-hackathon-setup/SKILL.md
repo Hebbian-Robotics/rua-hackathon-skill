@@ -59,11 +59,10 @@ git checkout --detach "v$rua_version"
 uvx --from "hebbian-rua==$rua_version" rua serve --help
 ```
 
-The version comes from the release manifest, not `examples/python/pyproject.toml`:
-that example uses the checkout as an editable dependency. If the matching tag or
-wheel is unavailable, stop and use a published release tag instead of mixing
-versions. Use the same version for the station and bundled CLI. The viewer uses
-the SDK from the matching checkout.
+Read the version from the root release manifest. If the matching tag or wheel
+is unavailable, stop and use a published release tag instead of mixing
+versions. Use the same version for the station and bundled CLI. The viewer and
+examples in the matching checkout use the SDK for that release.
 
 Connect the physical arm and wrist camera, then remove the camera’s lens cap.
 From the RUA checkout root, clone the shared arm configs into a sibling
